@@ -12,7 +12,7 @@ A 10-step agent pipeline on NVIDIA Nemotron. A danger filter runs before any mod
 
 [![Lyfe Health Check-In demo video](https://santisky8.github.io/img/checkin-video.webp)](https://www.youtube.com/watch?v=pd6DNtmnUbw)
 
-**[Lyfe Health](https://santisky8.github.io/#lyfe-health)**: wellness platform, sole engineer. Website live at [lyfehealth.ca](https://lyfehealth.ca); Flutter app in development.
+**[Lyfe Health](https://santisky8.github.io/#lyfe-health)**: wellness platform, Lead Software Engineer. Website live at [lyfehealth.ca](https://lyfehealth.ca); Flutter app in development.
 A multi-agent pipeline (5 LLM agents, OpenAI and Claude APIs, RAG) cut article production from 8 to 12 hours to 15 minutes. Astro, React, Supabase, Cloudflare R2, Netlify: zero hosting cost and 50% faster page loads.
 
 **[Lyfe Time](https://santisky8.github.io/#lyfe-time)**: Android planner in Flutter, in development. Saved posts and screenshots become small steps on your calendar. [lyfetime.ca](https://lyfetime.ca)
